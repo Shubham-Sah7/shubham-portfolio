@@ -13,7 +13,12 @@
       "Bash(unzip -o /tmp/gh.zip -d /tmp/gh_cli/)",
       "Bash(chmod +x /tmp/gh_cli/gh_2.65.0_macOS_arm64/bin/gh)",
       "Bash(/tmp/gh_cli/gh_2.65.0_macOS_arm64/bin/gh --version)",
-      "Bash(/tmp/gh_cli/gh_2.65.0_macOS_arm64/bin/gh auth *)"
+      "Bash(/tmp/gh_cli/gh_2.65.0_macOS_arm64/bin/gh auth *)",
+      "Bash(jobs -l)",
+      "Bash(wait)",
+      "Bash(/tmp/gh_cli/gh_2.65.0_macOS_arm64/bin/gh repo *)",
+      "Bash(npx vercel *)",
+      "Bash(/tmp/gh_cli/gh_2.65.0_macOS_arm64/bin/gh pr create --title 'Portfolio build — editorial interactive homepage with Vercel deployment' --body ' *)"
     ]
   }
 }
