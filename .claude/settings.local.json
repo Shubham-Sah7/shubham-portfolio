@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(brew install *)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Bash(curl -sL https://github.com/cli/cli/releases/download/v2.65.0/gh_2.65.0_macOS_arm64.tar.gz -o /tmp/gh.tar.gz)",
+      "Bash(tar -xzf /tmp/gh.tar.gz -C /tmp)",
+      "Read(//tmp/gh_2.65.0_macOS_arm64/**)",
+      "Bash(curl -sL \"https://github.com/cli/cli/releases/download/v2.65.0/gh_2.65.0_macOS_arm64.zip\" -o /tmp/gh.zip)",
+      "Bash(unzip -o /tmp/gh.zip -d /tmp/gh_cli/)",
+      "Bash(chmod +x /tmp/gh_cli/gh_2.65.0_macOS_arm64/bin/gh)",
+      "Bash(/tmp/gh_cli/gh_2.65.0_macOS_arm64/bin/gh --version)",
+      "Bash(/tmp/gh_cli/gh_2.65.0_macOS_arm64/bin/gh auth *)"
+    ]
+  }
+}
