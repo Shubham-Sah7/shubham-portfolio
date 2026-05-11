@@ -17,7 +17,8 @@
       "Bash(jobs -l)",
       "Bash(wait)",
       "Bash(/tmp/gh_cli/gh_2.65.0_macOS_arm64/bin/gh repo *)",
-      "Bash(npx vercel *)"
+      "Bash(npx vercel *)",
+      "Bash(/tmp/gh_cli/gh_2.65.0_macOS_arm64/bin/gh pr create --title 'Portfolio build — editorial interactive homepage with Vercel deployment' --body ' *)"
     ]
   }
 }
